@@ -9,5 +9,5 @@ Reusable [Claude Code](https://claude.com/claude-code) skills. Copy any folder f
 | `design2code` | Figma to tokens, theme files (MUI/Tailwind/SCSS/CSS), React icons and Storybook stories |
 | `extracting-figma-tokens` | Narrower Figma token extraction (colors, fonts, spacing) |
 | `fan-out` | Checklist for splitting work across parallel subagents safely |
-| `retrospective` | End-of-session retro that saves durable lessons to memory |
+| `retrospective` | Scrum retro (went well, went wrong, improve, lessons, action items) for personal or work projects; saves lessons to whatever memory is available |
 | `standup` | Scrum-style daily check-in |
