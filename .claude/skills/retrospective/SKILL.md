@@ -119,8 +119,8 @@ Work retros often get shared and can outlive the session, so:
 - **Blameless.** Describe what happened and the process gap, not who caused it. Don't name
   coworkers in "went wrong"; roles are enough ("the reviewer", "ops").
 - **No sensitive data** in the retro or in memory: no credentials, tokens, account numbers,
-  customer or user data, internal hostnames or IPs, or anything classified, export-controlled
-  or marked confidential. Describe it generically ("the staging account", "a customer record").
+  customer or user data, internal hostnames or IPs, or anything restricted or marked
+  confidential. Describe it generically ("the staging account", "a customer record").
   Follow the employer's rules on where AI-generated notes may be stored; if unsure, keep the
   retro in the chat and don't save it.
 - **Separate personal from team lessons.** How the user likes Claude to work goes to their
