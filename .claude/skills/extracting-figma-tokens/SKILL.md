@@ -12,7 +12,7 @@ Extract design tokens (colors, typography, spacing, icons) from Figma files via 
 
 **Use this skill when:**
 - User says "extract theme", "extract colors/fonts/styles", "convert to theme", "get design tokens"
-- User provides Figma link like: `@https://figma-gov.com/design/FILE_ID?node-id=NODE_ID`
+- User provides Figma link like: `@https://www.figma.com/design/FILE_ID?node-id=NODE_ID`
 - Request includes phrases mentioning "Figma variables" or "design system tokens"
 - User asks to "sync theme from Figma" or "update theme tokens"
 
@@ -53,7 +53,7 @@ Extract the file ID and node ID from the Figma URL:
 
 **If the link is malformed or missing node-id:** Ask user to clarify which Figma node to extract from.
 
-Handle both `figma.com` and `figma-gov.com` domains.
+Handle `figma.com` links and any other Figma host the user's organization uses.
 
 ### Step 2: Verify Figma Access
 
