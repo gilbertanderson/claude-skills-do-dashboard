@@ -456,7 +456,7 @@ Found a bug or want to improve a sub-skill?
 
 ## Architecture
 
-See [ARCHITECTURE.md](./ARCHITECTURE.md) for technical details.
+See [SUPERPOWER.md](./SUPERPOWER.md) for how the pipeline runs.
 
 ## Version Compatibility
 
